@@ -8,3 +8,5 @@
 include:
   - board: nice_nano_v2
     shield: version0_65
+  - board: nice_nano_v2
+    shield: settings_reset
